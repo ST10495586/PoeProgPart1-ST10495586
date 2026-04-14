@@ -39,7 +39,6 @@ public class Login {
     }
 
     // 3. Cell Phone Validation (Regex based as requested)
-    // Criteria: International code (+27) and no more than 10 characters after the code
     public boolean checkCellPhoneNumber(String phone) {
         String regex = "^\\+27\\d{7,9}$"; // Adjusts for international code + remaining digits
         return Pattern.matches(regex, phone);
